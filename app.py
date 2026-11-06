@@ -23,7 +23,7 @@ if uploaded_file:
 
     st.markdown("---")
     st.header("Resume Summary")
-    st.markdown(f"<div style='background-color: #0000; padding:>")
+    st.markdown(f"<div style='background-color: #0000; padding: 10px;'>{summary}</div>")
 
          
          
