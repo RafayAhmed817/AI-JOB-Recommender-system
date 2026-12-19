@@ -1,5 +1,0 @@
-streamlit
-langchain_google_genai
-pymupdf
-python-dotenv
-apify-client
