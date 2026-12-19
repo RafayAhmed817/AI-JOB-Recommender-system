@@ -15,3 +15,10 @@ __pycache__/
 # Uploaded resumes (personal data)
 uploads/
 *.pdf
+
+# Personal notes: kept on my computer, not on GitHub
+CLAUDE.md
+CHANGES_FROM_MY_LAYOUT.md
+
+# Old clone of this repo that sits inside the project folder
+AI-JOB-Recommender-system/
