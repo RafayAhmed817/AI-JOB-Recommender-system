@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Secrets: never commit your real keys
+.env
+
+# Editors / OS
+.vscode/
+.DS_Store
+
+# Uploaded resumes (personal data)
+uploads/
+*.pdf

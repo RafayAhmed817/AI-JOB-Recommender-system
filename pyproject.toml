@@ -1,0 +1,36 @@
+[project]
+name = "job-recommender-system"
+version = "0.1.0"
+description = "Upload a resume, get an AI career analysis, and ranked LinkedIn jobs. Built with LangChain, Gemini, Apify and FastAPI."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    # LangChain core: prompts, LCEL (the | pipe), RunnableParallel, etc.
+    "langchain-core>=1.0",
+    # Gemini chat model for LangChain (ChatGoogleGenerativeAI)
+    "langchain-google-genai>=4.0",
+    # Reads the resume PDF (see src/resume_loader.py)
+    "pypdf>=5.0",
+    # Apify: runs the LinkedIn scraper actor
+    "apify-client>=3.0",
+    # Web API
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "python-multipart>=0.0.9", # needed by FastAPI for file uploads
+    # Settings from .env
+    "pydantic>=2.7",
+    "pydantic-settings>=2.4",
+    # Streamlit UI (app.py) and the HTTP client it uses to call the API
+    "streamlit>=1.40",
+    "httpx>=0.27",
+    # MCP server (mcp_server.py). v2 renamed FastMCP to MCPServer.
+    "mcp>=2.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0", "pytest-asyncio>=0.24"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
